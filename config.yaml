@@ -1,0 +1,24 @@
+# General settings
+verbose: true
+random_state: 42
+
+# Dataset configuration
+dataset:
+  training_data_path: "./dataset/training_data.csv"
+  test_data_path: "./dataset/test_data.csv"
+  validation_size: 0.2
+
+# Model saving path
+model_save_path: "./saved_model/"
+
+# Model parameters
+model:
+  decision_tree:
+    criterion: "gini"
+
+  random_forest:
+    n_estimators: 100
+
+  gradient_boost:
+    n_estimators: 100
+    criterion: "friedman_mse"
